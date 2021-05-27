@@ -27,7 +27,7 @@ Sobre aquesta pàgina l'unic que hem de fer és iniciar sessió. En cas de tindr
 
 * Top Tracks Artista: Mostra les cançons amb més vistes del artita. El usuari pot triar el limit a visualitzar. Amb un limit 5.  
 ![image](https://user-images.githubusercontent.com/71662908/119879563-a6ed4a80-bf2b-11eb-8a2e-96079905da1e.png)  
-Amb un limit 10.  
+Amb un limit 20.  
 ![image](https://user-images.githubusercontent.com/71662908/119880607-b5883180-bf2c-11eb-8f60-cf3d46e07d3d.png)  
 
 * Top Albums Artista: Mostra els albums amb més vistes del artista. El usuari pot triar el limit a visualitzar. Amb un limit 10.  

@@ -19,8 +19,9 @@ Sobre aquesta pàgina l'unic que hem de fer és iniciar sessió. En cas de tindr
 * * Redirecciona a la pàgina que es mostra a les captures.  
 * * Redirecciona a la pàgina d'inici de sessió de Last Fm.  
 * * Redirecciona a la pàgina de registre de Last Fm.  
-* * Redirecciona a la pàgina on apareix una funcionalitat amb un Form Selest de Països.  
-* * No redirecciona a cap lloc, però al fer clic crear un tag sobre una canço del artista.  
+* * Redirecciona a la pàgina on apareix una funcionalitat amb un Form Selest de Paisos.  
+* * No redirecciona a cap lloc, però al fer clic crear un tag sobre una canço del artista. En el meu cas el Tag que he agregat és Intense sobre el Track Beerus.  
+![image](https://user-images.githubusercontent.com/71662908/119881323-727a8e00-bf2d-11eb-97d8-9a3a020023ff.png)  
 
 * Usuari: Un cop iniciada la sessió es mostra el nom d'usuari i la imatge del usuari a la part superior esquerra de la pàgina.  
 ![image](https://user-images.githubusercontent.com/71662908/119880340-7063ff80-bf2c-11eb-81b2-8a950ffe136b.png)  
@@ -32,4 +33,11 @@ Amb un limit 20.
 
 * Top Albums Artista: Mostra els albums amb més vistes del artista. El usuari pot triar el limit a visualitzar. Amb un limit 10.  
 ![image](https://user-images.githubusercontent.com/71662908/119880269-5d512f80-bf2c-11eb-93f1-e89f78dc32db.png)  
+
+## Paginà que mostra els millors Tracks per paisos.  
+![image](https://user-images.githubusercontent.com/71662908/119881110-36dfc400-bf2d-11eb-8545-c9df65bf536a.png)  
+Mitjançant el html Select s'ha de seleccionar un dels paisos i clicar sobre el boto per mostrar la taula. Amb un limit de 10.  
+![image](https://user-images.githubusercontent.com/71662908/119881205-4e1eb180-bf2d-11eb-8026-ab5ad8d37cf7.png)  
+
+
 

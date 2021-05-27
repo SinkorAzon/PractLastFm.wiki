@@ -25,8 +25,10 @@ Sobre aquesta pàgina l'unic que hem de fer és iniciar sessió. En cas de tindr
 * Usuari: Un cop iniciada la sessió es mostra el nom d'usuari i la imatge del usuari a la part superior esquerra de la pàgina.  
 ![image](https://user-images.githubusercontent.com/71662908/119880340-7063ff80-bf2c-11eb-81b2-8a950ffe136b.png)  
 
-* Top Tracks Artista: Mostra les cançons amb més vistes del artita. El usuari pot triar el limit a visualitzar. amb un limit 5.  
+* Top Tracks Artista: Mostra les cançons amb més vistes del artita. El usuari pot triar el limit a visualitzar. Amb un limit 5.  
 ![image](https://user-images.githubusercontent.com/71662908/119879563-a6ed4a80-bf2b-11eb-8a2e-96079905da1e.png)  
+Amb un limit 10.  
+![image](https://user-images.githubusercontent.com/71662908/119880607-b5883180-bf2c-11eb-8f60-cf3d46e07d3d.png)  
 
 * Top Albums Artista: Mostra els albums amb més vistes del artista. El usuari pot triar el limit a visualitzar. Amb un limit 10.  
 ![image](https://user-images.githubusercontent.com/71662908/119880269-5d512f80-bf2c-11eb-93f1-e89f78dc32db.png)  

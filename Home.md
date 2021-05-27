@@ -21,7 +21,10 @@ Sobre aquesta pàgina l'unic que hem de fer és iniciar sessió. En cas de tindr
 > * 3. Redirecciona a la pàgina de registre de Last Fm.  
 > * 4. Redirecciona a la pàgina on apareix una funcionalitat amb un Form Selest de Països.  
 > * 5. No redirecciona a cap lloc, però al fer clic crear un tag sobre una canço del artista.  
+
 * Usuari: Un cop iniciada la sessió es mostra el nom d'usuari i la imatge del usuari a la part superior esquerra de la pàgina.  
+![image](https://user-images.githubusercontent.com/71662908/119880340-7063ff80-bf2c-11eb-81b2-8a950ffe136b.png)  
+
 * Top Tracks Artista: Mostra les cançons amb més vistes del artita. El usuari pot triar el limit a visualitzar. amb un limit 5.  
 ![image](https://user-images.githubusercontent.com/71662908/119879563-a6ed4a80-bf2b-11eb-8a2e-96079905da1e.png)  
 
